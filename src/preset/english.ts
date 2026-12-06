@@ -183,13 +183,21 @@ export const englishDataset = new DataSet<{
 	.addPhrase((phrase) => phrase.setMetadata({ originalWord: 'bastard' }).addPattern(pattern`bas[s]tard`))
 	.addPhrase((phrase) => phrase.setMetadata({ originalWord: 'bestiality' }).addPattern(pattern`be[e][a]s[s]tial`))
 	.addPhrase((phrase) =>
-		phrase.setMetadata({ originalWord: 'bitch' }).addPattern(pattern`bitch`).addPattern(pattern`bich|`),
+		phrase
+			.setMetadata({ originalWord: 'bitch' })
+			.addPattern(pattern`bitch`)
+			.addPattern(pattern`bich|`)
+			.addWhitelistedTerm('nebbich'),
 	)
 	.addPhrase((phrase) => phrase.setMetadata({ originalWord: 'blowjob' }).addPattern(pattern`b[b]l[l][o]wj[o]b`))
 	.addPhrase((phrase) => phrase.setMetadata({ originalWord: 'bollocks' }).addPattern(pattern`bol[l]ock`))
 	.addPhrase((phrase) => phrase.setMetadata({ originalWord: 'boob' }).addPattern(pattern`boob`))
 	.addPhrase((phrase) =>
-		phrase.setMetadata({ originalWord: 'boonga' }).addPattern(pattern`boonga`).addWhitelistedTerm('baboon ga'),
+		phrase
+			.setMetadata({ originalWord: 'boonga' })
+			.addPattern(pattern`boonga`)
+			.addWhitelistedTerm('baboon ga')
+			.addWhitelistedTerm('boongar'),
 	)
 	.addPhrase((phrase) => phrase.setMetadata({ originalWord: 'buttplug' }).addPattern(pattern`buttplug`))
 	.addPhrase((phrase) => phrase.setMetadata({ originalWord: 'chingchong' }).addPattern(pattern`chingchong`))
@@ -248,7 +256,12 @@ export const englishDataset = new DataSet<{
 			.addPattern(pattern`e[e]acul[l]ate`),
 	)
 	.addPhrase((phrase) =>
-		phrase.setMetadata({ originalWord: 'fag' }).addPattern(pattern`|fag`).addPattern(pattern`fggot`),
+		phrase
+			.setMetadata({ originalWord: 'fag' })
+			.addPattern(pattern`|fag`)
+			.addPattern(pattern`fggot`)
+			.addWhitelistedTerm('fagan')
+			.addWhitelistedTerm('fagus'),
 	)
 	.addPhrase((phrase) => phrase.setMetadata({ originalWord: 'felch' }).addPattern(pattern`fe[e]l[l]ch`))
 	.addPhrase((phrase) => phrase.setMetadata({ originalWord: 'fellatio' }).addPattern(pattern`f[e][e]llat`))
@@ -262,6 +275,9 @@ export const englishDataset = new DataSet<{
 			.addPattern(pattern`|fu|`)
 			.addPattern(pattern`|fuk`)
 			.addWhitelistedTerm('fick')
+			.addWhitelistedTerm('feckless')
+			.addWhitelistedTerm('maffick')
+			.addWhitelistedTerm('traffick')
 			.addWhitelistedTerm('kung-fu')
 			.addWhitelistedTerm('kung fu'),
 	)
@@ -296,7 +312,8 @@ export const englishDataset = new DataSet<{
 			.addPattern(pattern`n[i]gga`)
 			.addPattern(pattern`|nig|`)
 			.addPattern(pattern`|nigs|`)
-			.addWhitelistedTerm('snigger'),
+			.addWhitelistedTerm('snigger')
+			.addWhitelistedTerm('niggard'),
 	)
 	.addPhrase((phrase) =>
 		phrase.setMetadata({ originalWord: 'orgasm' }).addPattern(pattern`[or]gasm`).addWhitelistedTerm('gasma'),
@@ -332,7 +349,15 @@ export const englishDataset = new DataSet<{
 			.addPattern(pattern`|rapis[s]t`)
 			.addWhitelistedTerm('rapper'),
 	)
-	.addPhrase((phrase) => phrase.setMetadata({ originalWord: 'retard' }).addPattern(pattern`retard`))
+	.addPhrase((phrase) =>
+		phrase
+			.setMetadata({ originalWord: 'retard' })
+			.addPattern(pattern`retard`)
+			.addWhitelistedTerm('retardant')
+			.addWhitelistedTerm('retardation')
+			.addWhitelistedTerm('retarder')
+			.addWhitelistedTerm('retarding'),
+	)
 	.addPhrase((phrase) => phrase.setMetadata({ originalWord: 'scat' }).addPattern(pattern`|s[s]cat|`))
 	.addPhrase((phrase) => phrase.setMetadata({ originalWord: 'semen' }).addPattern(pattern`|s[s]e[e]me[e]n`))
 	.addPhrase((phrase) =>
@@ -346,7 +371,10 @@ export const englishDataset = new DataSet<{
 			.addWhitelistedTerm('s hit')
 			.addWhitelistedTerm('sh it')
 			.addWhitelistedTerm('shi t')
-			.addWhitelistedTerm('shitake'),
+			.addWhitelistedTerm('shitake')
+			.addWhitelistedTerm('mishit')
+			.addWhitelistedTerm('shittah')
+			.addWhitelistedTerm('shittim'),
 	)
 	.addPhrase((phrase) => phrase.setMetadata({ originalWord: 'slut' }).addPattern(pattern`s[s]lut`))
 	.addPhrase((phrase) => phrase.setMetadata({ originalWord: 'spastic' }).addPattern(pattern`|spastic`))
